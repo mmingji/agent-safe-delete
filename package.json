@@ -1,0 +1,29 @@
+{
+  "name": "agent-safe-delete",
+  "version": "1.0.0",
+  "description": "Cross-agent safe delete skill and zero-dependency Node.js guard script with workspace jail, circuit breakers, plan/apply token verification, and OS recycle bin.",
+  "type": "module",
+  "license": "MIT",
+  "author": "mmingji",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mmingji/agent-safe-delete.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test scripts/safe-delete.test.mjs"
+  },
+  "keywords": [
+    "ai-agent",
+    "agent-skill",
+    "safe-delete",
+    "recycle-bin",
+    "guardrails",
+    "antigravity",
+    "claude-code",
+    "codex",
+    "cursor"
+  ]
+}
